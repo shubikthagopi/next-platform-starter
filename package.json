@@ -1,6 +1,7 @@
 {
-    "name": "next-netlify-platform-starter",
-    "version": "0.1.0",
+    "name": "pharmacy-management-app",
+    "version": "1.0.0",
+    "description": "Comprehensive Pharmacy Management System",
     "private": true,
     "scripts": {
         "dev": "next dev",
@@ -16,7 +17,10 @@
         "next": "15.3.4",
         "react": "18.3.1",
         "react-dom": "18.3.1",
-        "unique-names-generator": "^4.7.1"
+        "unique-names-generator": "^4.7.1",
+        "lucide-react": "^0.263.1",
+        "date-fns": "^2.30.0",
+        "recharts": "^2.8.0"
     },
     "devDependencies": {
         "@tailwindcss/postcss": "^4.0.15",
